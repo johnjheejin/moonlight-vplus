@@ -234,7 +234,7 @@
     <string name="pacing_smoothness">부드러움 우선(지연 시간 증가)</string>
     <string name="category_help">도움말</string>
     <string name="title_checkbox_reduce_refresh_rate">주사율 감소 허용</string>
-    <string name="summary_checkbox_reduce_refresh_rate">화면 주사율을 낮춰서 영상 지연 시간이 증가하고 전력을 절약할 수 있습니다.</string>
+    <string name="summary_checkbox_reduce_refresh_rate">‘균형’ 모드에서만 적용됩니다. 스트리밍 프레임률에 맞는 더 낮은 화면 주사율을 사용하면 전력을 절약할 수 있지만, 영상 지연이 늘어날 수 있습니다.</string>
     <string name="frame_conversion_error">호스트 PC에서 치명적인 비디오 인코딩 오류를 보고했습니다.
 \n
 \nHDR 모드를 비활성화하거나 스트리밍 해상도를 변경하거나 호스트 PC의 디스플레이 해상도를 변경해 보십시오.</string>
